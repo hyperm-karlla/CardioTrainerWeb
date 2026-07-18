@@ -1,0 +1,31 @@
+{
+    "title": "30 Minuten Cardio",
+
+    "rounds": 3,
+
+    "prepareTime": 5,
+    "workTime": 45,
+    "restTime": 15,
+
+    "exercises": [
+
+        {
+            "name": "Jumping Jacks",
+            "image": "assets/images/jumping.png",
+            "description": "Locker springen und Arme über den Kopf führen."
+        },
+
+        {
+            "name": "Burpees",
+            "image": "assets/images/burpees.png",
+            "description": "Liegestütz mit Strecksprung."
+        },
+
+        {
+            "name": "Mountain Climbers",
+            "image": "assets/images/mountain.png",
+            "description": "Schnelle Kniebewegungen."
+        }
+
+    ]
+}
